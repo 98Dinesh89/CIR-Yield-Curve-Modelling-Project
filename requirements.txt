@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+filterpy     
+statsmodels
+scikit-learn
+jupyter
+scikit-learn>=1.2
+ipykernel>=6.0
